@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+fman/__init__.py
+fman/main.py
+fman/utils.py
+fman.egg-info/PKG-INFO
+fman.egg-info/SOURCES.txt
+fman.egg-info/dependency_links.txt
+fman.egg-info/entry_points.txt
+fman.egg-info/requires.txt
+fman.egg-info/top_level.txt
+fman/commands/__init__.py
+fman/commands/clean.py
+fman/commands/dupes.py
+fman/commands/main.py
+fman/commands/organize.py
+fman/commands/scan.py

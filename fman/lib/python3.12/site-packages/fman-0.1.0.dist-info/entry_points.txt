@@ -1,0 +1,2 @@
+[console_scripts]
+fman = fman.main:app

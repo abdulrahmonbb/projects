@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: fman
+Version: 0.1.0
+Summary: A CLI tool to scan, organize, and clean up files
+Requires-Python: >=3.10
+Requires-Dist: typer>=0.12
+Requires-Dist: rich>=13
